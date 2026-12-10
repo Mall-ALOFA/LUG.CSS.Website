@@ -181,8 +181,8 @@ MIT License — feel free to use for your own society!
 
 - **Technical Issues**: Create a GitHub Issue
 - **Content Updates**: Use `/admin` (Decap CMS)
-- **General Questions**: css@lancaster.edu.gh
+- **General Questions**: mallo.alofa@gmail.com
 
 ---
 
-Built with ❤️ by the CSS Technical Team at Lancaster University Ghana
+Built with Neumotron 3 Ultra 550B A55B (Nvidia) by Mall from Lancaster University Ghana
