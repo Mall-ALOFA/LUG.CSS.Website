@@ -1,0 +1,60 @@
+{
+  "support": [
+    {
+      "id": "general",
+      "type": "email",
+      "label": "General Inquiries",
+      "value": "css@lancaster.edu.gh",
+      "link": "mailto:css@lancaster.edu.gh",
+      "description": "For general questions about the society, membership, or partnerships"
+    },
+    {
+      "id": "events",
+      "type": "email",
+      "label": "Events & Workshops",
+      "value": "events@lug-css.com",
+      "link": "mailto:events@lug-css.com",
+      "description": "For event collaborations, speaker inquiries, or workshop proposals"
+    },
+    {
+      "id": "welfare",
+      "type": "email",
+      "label": "Student Welfare",
+      "value": "welfare@lug-css.com",
+      "link": "mailto:welfare@lug-css.com",
+      "description": "Confidential support for student concerns and wellbeing"
+    },
+    {
+      "id": "tech",
+      "type": "email",
+      "label": "Technical Support",
+      "value": "tech@lug-css.com",
+      "link": "mailto:tech@lug-css.com",
+      "description": "Website issues, platform access, or technical questions"
+    },
+    {
+      "id": "whatsapp",
+      "type": "whatsapp",
+      "label": "WhatsApp Support",
+      "value": "+233 XX XXX XXXX",
+      "link": "https://wa.me/233XXXXXXXXXX",
+      "description": "Quick questions via WhatsApp (Mon-Fri, 9am-5pm GMT)"
+    },
+    {
+      "id": "discord",
+      "type": "discord",
+      "label": "Discord Community",
+      "value": "Join Our Server",
+      "link": "https://discord.gg/your-invite",
+      "description": "Real-time chat with members, announcements, and help channels"
+    },
+    {
+      "id": "office",
+      "type": "location",
+      "label": "Physical Office",
+      "value": "Computer Science Dept, Block B, Lancaster University Ghana",
+      "link": "",
+      "description": "Visit us during office hours (check Discord for times)"
+    }
+  ]
+}

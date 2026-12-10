@@ -1,0 +1,226 @@
+# Decap CMS Configuration for LUG CSS Website
+# Access at: yoursite.vercel.app/admin
+
+backend:
+  name: git-gateway
+  branch: main
+  repo: Mall-ALOFA/LUG.CSS.Website
+
+media_folder: public/images
+public_folder: /images
+
+site_url: https://lug-css-website.vercel.app
+logo_url: /images/logo.jpg
+
+slug:
+  encoding: ascii
+  sanitize_replacement: '-'
+
+publish_mode: editorial_workflow
+
+preview:
+  url: /admin/preview
+
+collections:
+  # Site Configuration
+  - name: site
+    label: Site Configuration
+    files:
+      - name: site
+        label: General Settings
+        file: content/site.json
+        fields:
+          - { name: name, label: Society Name, widget: string }
+          - { name: shortName, label: Short Name, widget: string }
+          - { name: university, label: University, widget: string }
+          - { name: tagline, label: Tagline, widget: string }
+          - { name: description, label: Description, widget: text }
+          - name: hero
+            label: Hero Section
+            widget: object
+            fields:
+              - { name: headline, label: Headline, widget: string }
+              - { name: subheadline, label: Subheadline, widget: text }
+              - name: primaryCTA
+                label: Primary CTA
+                widget: object
+                fields:
+                  - { name: text, label: Button Text, widget: string }
+                  - { name: href, label: Link, widget: string }
+              - name: secondaryCTA
+                label: Secondary CTA
+                widget: object
+                fields:
+                  - { name: text, label: Button Text, widget: string }
+                  - { name: href, label: Link, widget: string }
+          - name: social
+            label: Social Links
+            widget: object
+            fields:
+              - { name: discord, label: Discord, widget: string }
+              - { name: github, label: GitHub, widget: string }
+              - { name: linkedin, label: LinkedIn, widget: string }
+              - { name: twitter, label: Twitter/X, widget: string }
+              - { name: instagram, label: Instagram, widget: string }
+              - { name: email, label: Email, widget: string }
+          - name: contact
+            label: Contact Info
+            widget: object
+            fields:
+              - { name: address, label: Address, widget: string }
+              - { name: office, label: Office Location, widget: string }
+          - name: brand
+            label: Brand Colors
+            widget: object
+            fields:
+              - { name: primaryColor, label: Primary Color, widget: string }
+              - { name: primaryColorDark, label: Primary Dark, widget: string }
+              - { name: primaryColorLight, label: Primary Light, widget: string }
+
+  # Contacts
+  - name: contacts
+    label: Contact & Support
+    file: content/contacts.json
+    fields:
+      - name: support
+        label: Support Contacts
+        widget: list
+        fields:
+          - { name: id, label: ID (unique), widget: string }
+          - { name: type, label: Type, widget: select, options: [email, whatsapp, discord, location] }
+          - { name: label, label: Display Label, widget: string }
+          - { name: value, label: Display Value, widget: string }
+          - { name: link, label: Action Link, widget: string, required: false }
+          - { name: description, label: Description, widget: text }
+
+  # Sponsors
+  - name: sponsors
+    label: Sponsors
+    file: content/sponsors.json
+    fields:
+      - name: tiers
+        label: Sponsor Tiers
+        widget: list
+        fields:
+          - { name: name, label: Tier Name, widget: string }
+          - { name: color, label: Gradient Color Class, widget: string, hint: 'e.g., from-yellow-400 to-yellow-600' }
+          - name: sponsors
+            label: Sponsors
+            widget: list
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: logo, label: Logo Path, widget: string, hint: 'Path in public/images/sponsors/' }
+              - { name: website, label: Website URL, widget: string }
+              - { name: description, label: Description, widget: text }
+
+  # Events
+  - name: events
+    label: Events
+    folder: content/events
+    create: true
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    preview_path: events/{{slug}}
+    fields:
+      - { name: slug, label: Slug (URL), widget: string, hint: 'auto-generated from title' }
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, format: 'YYYY-MM-DD' }
+      - { name: endDate, label: End Date (multi-day), widget: datetime, format: 'YYYY-MM-DD', required: false }
+      - { name: time, label: Start Time, widget: string, default: '18:00', pattern: ['^[0-9]{2}:[0-9]{2}$', 'Use HH:MM format'] }
+      - { name: location, label: Location, widget: string }
+      - { name: category, label: Category, widget: select, options: [Hackathon, Talk, Workshop, Social, 'Game Jam', Career, AGM, Other] }
+      - { name: description, label: Short Description, widget: text }
+      - { name: longDescription, label: Full Description, widget: markdown }
+      - { name: image, label: Image Path, widget: string, hint: 'Path in public/images/events/' }
+      - { name: rsvpLink, label: RSVP/Registration Link, widget: string }
+      - { name: capacity, label: Capacity, widget: number, default: 100 }
+      - { name: tags, label: Tags, widget: list, field: { name: tag, label: Tag, widget: string } }
+      - name: resources
+        label: Resources
+        widget: list
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: url, label: URL, widget: string }
+          - { name: type, label: Type, widget: select, options: [pdf, video, github, link] }
+      - { name: organizers, label: Organizer IDs, widget: list, field: { name: organizer, label: Organizer, widget: string }, hint: 'Executive IDs from executives collection' }
+      - { name: status, label: Status, widget: select, options: [upcoming, completed, cancelled], default: upcoming }
+
+  # Workshops
+  - name: workshops
+    label: Workshops
+    folder: content/workshops
+    create: true
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    preview_path: workshops/{{slug}}
+    fields:
+      - { name: slug, label: Slug (URL), widget: string }
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, format: 'YYYY-MM-DD' }
+      - { name: time, label: Start Time, widget: string, default: '16:00', pattern: ['^[0-9]{2}:[0-9]{2}$', 'Use HH:MM format'] }
+      - { name: duration, label: Duration, widget: string, default: '2 hours' }
+      - { name: location, label: Location, widget: string }
+      - { name: level, label: Level, widget: select, options: [Beginner, Intermediate, Advanced], default: Beginner }
+      - { name: description, label: Short Description, widget: text }
+      - { name: longDescription, label: Full Description, widget: markdown }
+      - { name: image, label: Image Path, widget: string, hint: 'Path in public/images/workshops/' }
+      - { name: registrationLink, label: Registration Link, widget: string }
+      - { name: capacity, label: Capacity, widget: number, default: 30 }
+      - { name: instructor, label: Instructor, widget: string }
+      - { name: tags, label: Tags, widget: list, field: { name: tag, label: Tag, widget: string } }
+      - name: resources
+        label: Resources
+        widget: list
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: url, label: URL, widget: string }
+          - { name: type, label: Type, widget: select, options: [pdf, video, github, link] }
+      - { name: series, label: Series (optional), widget: string, required: false }
+      - { name: status, label: Status, widget: select, options: [upcoming, completed, cancelled], default: upcoming }
+
+  # Executives
+  - name: executives
+    label: Executive Committee
+    folder: content/executives
+    create: true
+    slug: '{{year}}'
+    preview_path: executives
+    fields:
+      - { name: academicYear, label: Academic Year, widget: string, pattern: ['^\\d{4}-\\d{4}$', 'Format: 2024-2025'] }
+      - name: executives
+        label: Executive Members
+        widget: list
+        fields:
+          - { name: id, label: ID (unique, for references), widget: string }
+          - { name: name, label: Full Name, widget: string }
+          - { name: role, label: Role, widget: string }
+          - { name: pronouns, label: Pronouns, widget: string }
+          - { name: bio, label: Bio, widget: text }
+          - { name: photo, label: Photo Path, widget: string, hint: 'Path in public/images/exec/' }
+          - name: social
+            label: Social Links
+            widget: object
+            fields:
+              - { name: github, label: GitHub, widget: string, required: false }
+              - { name: linkedin, label: LinkedIn, widget: string, required: false }
+              - { name: twitter, label: Twitter/X, widget: string, required: false }
+              - { name: instagram, label: Instagram, widget: string, required: false }
+              - { name: email, label: Email, widget: string, required: false }
+          - { name: order, label: Display Order, widget: number }
+
+# UI Customization
+ui:
+  allowed_resources:
+    - '*.png'
+    - '*.jpg'
+    - '*.jpeg'
+    - '*.svg'
+    - '*.pdf'
+    - '*.md'
+    - '*.json'
+  preview:
+    url: /admin/preview
+  workflow:
+    statuses:
+      - { name: draft, label: Draft, color: '#999' }
+      - { name: in_review, label: In Review, color: '#f59f00' }
+      - { name: ready, label: Ready to Publish, color: '#00b8d4' }
+      - { name: published, label: Published, color: '#4caf50' }

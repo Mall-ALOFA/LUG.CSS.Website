@@ -1,0 +1,22 @@
+{
+  "slug": "welcome-hackathon-2024",
+  "title": "Welcome Hackathon 2024",
+  "date": "2024-10-15",
+  "endDate": "2024-10-16",
+  "time": "09:00",
+  "location": "Computer Science Lab, Block B",
+  "category": "Hackathon",
+  "description": "Kick off the academic year with our annual 24-hour hackathon! Open to all skill levels. Form teams, build something amazing, win prizes. Food, drinks, and swag provided throughout.",
+  "longDescription": "Our flagship welcome event brings together new and returning students for 24 hours of collaborative coding. Whether you're a first-year writing your first 'Hello World' or a final-year building complex systems, there's a place for you.\n\n**Tracks:**\n- **Beginner**: Build a simple web app or game\n- **Intermediate**: Create a useful tool or API\n- **Advanced**: Tackle a real-world problem with AI/ML\n\n**Prizes:**\n- 1st Place: ₵2,000 + internship interviews\n- 2nd Place: ₵1,000 + swag bags\n- 3rd Place: ₵500 + mentorship sessions\n- Best Beginner Project: ₵300\n\n**Schedule:**\n- Day 1, 9:00 AM: Registration & team formation\n- Day 1, 10:00 AM: Hacking begins\n- Day 1, 1:00 PM: Lunch\n- Day 1, 7:00 PM: Dinner\n- Day 2, 7:00 AM: Breakfast\n- Day 2, 9:00 AM: Submissions close\n- Day 2, 10:00 AM: Demos & judging\n- Day 2, 12:00 PM: Winners announced",
+  "image": "/images/events/welcome-hackathon-2024.jpg",
+  "rsvpLink": "https://forms.gle/welcome-hackathon-2024",
+  "capacity": 100,
+  "tags": ["hackathon", "beginner-friendly", "prizes", "team-based"],
+  "resources": [
+    { "title": "Hackathon Rules", "url": "/documents/hackathon-rules.pdf", "type": "pdf" },
+    { "title": "Project Template Repo", "url": "https://github.com/LUG-CSS/hackathon-starter", "type": "github" },
+    { "title": "Judging Criteria", "url": "/documents/judging-criteria.pdf", "type": "pdf" }
+  ],
+  "organizers": ["president", "events-officer"],
+  "status": "completed"
+}

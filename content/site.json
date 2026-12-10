@@ -1,0 +1,36 @@
+{
+  "name": "Computer Science Society",
+  "shortName": "CSS",
+  "university": "Lancaster University Ghana",
+  "tagline": "Empowering future technologists through community, learning, and innovation",
+  "description": "The Computer Science Society (CSS) at Lancaster University Ghana is a student-led community dedicated to fostering technological excellence, collaboration, and professional growth. We bring together students passionate about computing, software engineering, and technology to learn, build, and network.",
+  "hero": {
+    "headline": "Where Code Meets Community",
+    "subheadline": "Join Lancaster University Ghana's vibrant tech community. Learn new skills, build projects, attend events, and connect with fellow computer science students.",
+    "primaryCTA": {
+      "text": "Join Our Discord",
+      "href": "https://discord.gg/your-invite"
+    },
+    "secondaryCTA": {
+      "text": "View Events",
+      "href": "/events"
+    }
+  },
+  "social": {
+    "discord": "https://discord.gg/your-invite",
+    "github": "https://github.com/LUG-CSS",
+    "linkedin": "https://linkedin.com/company/lug-css",
+    "twitter": "https://twitter.com/LUG_CSS",
+    "instagram": "https://instagram.com/lug_css",
+    "email": "css@lancaster.edu.gh"
+  },
+  "contact": {
+    "address": "Lancaster University Ghana, Accra, Ghana",
+    "office": "Computer Science Department, Block B"
+  },
+  "brand": {
+    "primaryColor": "#1E40AF",
+    "primaryColorDark": "#1E3A8A",
+    "primaryColorLight": "#3B82F6"
+  }
+}

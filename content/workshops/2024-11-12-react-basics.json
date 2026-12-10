@@ -1,0 +1,25 @@
+{
+  "slug": "react-basics-workshop",
+  "title": "React Basics: Build Your First Component",
+  "date": "2024-11-12",
+  "time": "15:00",
+  "duration": "3 hours",
+  "location": "CS Lab 1, Block B",
+  "category": "Workshop",
+  "level": "Beginner",
+  "description": "Learn React fundamentals by building a real project. Components, props, state, and hooks — everything to start your frontend journey.",
+  "longDescription": "React is the most popular frontend library. This workshop takes you from zero to building interactive UIs.\n\n**What You'll Learn:**\n- What is React and why use it\n- Components: functional vs class\n- JSX syntax and rendering\n- Props: passing data to components\n- State with useState hook\n- Event handling\n- Conditional rendering\n- Lists and keys\n- Basic styling approaches\n\n**Prerequisites:**\n- Basic HTML, CSS, JavaScript (ES6+)\n- Node.js installed\n- VS Code recommended\n- Git & GitHub basics (or attend our Git workshop first)\n\n**Project:** Build a **Task Manager App** with:\n- Add/edit/delete tasks\n- Mark complete/incomplete\n- Filter (all/active/completed)\n- Local storage persistence\n- Responsive design\n\n**Materials Provided:**\n- Starter code repository\n- Step-by-step tutorial (PDF)\n- Component reference card\n- Deployed example\n- Video recording",
+  "image": "/images/workshops/react-basics.jpg",
+  "registrationLink": "https://forms.gle/react-basics-workshop",
+  "capacity": 35,
+  "instructor": "Education Officer",
+  "tags": ["react", "frontend", "javascript", "hooks", "components"],
+  "resources": [
+    { "title": "Workshop Tutorial", "url": "/documents/react-tutorial.pdf", "type": "pdf" },
+    { "title": "Starter Code", "url": "https://github.com/LUG-CSS/react-starter", "type": "github" },
+    { "title": "Completed Project", "url": "https://github.com/LUG-CSS/react-task-manager", "type": "github" },
+    { "title": "React Docs", "url": "https://react.dev", "type": "link" }
+  ],
+  "series": "Frontend Development",
+  "status": "upcoming"
+}

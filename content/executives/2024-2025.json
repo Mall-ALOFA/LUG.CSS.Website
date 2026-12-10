@@ -1,0 +1,133 @@
+{
+  "academicYear": "2024-2025",
+  "executives": [
+    {
+      "id": "president",
+      "name": "Alofa Mallory",
+      "role": "President",
+      "pronouns": "she/her",
+      "bio": "Final-year Computer Science student passionate about building inclusive tech communities. Previously served as Events Officer. Leads strategy, external partnerships, and overall society direction.",
+      "photo": "/images/exec/alofa-mallory.jpg",
+      "social": {
+        "github": "https://github.com/mall-alofa",
+        "linkedin": "https://linkedin.com/in/alofa-mallory",
+        "twitter": "https://twitter.com/mall_alofa",
+        "email": "president@lug-css.com"
+      },
+      "order": 1
+    },
+    {
+      "id": "vice-president",
+      "name": "Gael Kabore",
+      "role": "Vice President",
+      "pronouns": "he/him",
+      "bio": "Third-year CS student focused on developer experience and community building. Manages internal operations, supports all officers, and leads membership growth initiatives.",
+      "photo": "/images/exec/gael-kabore.jpg",
+      "social": {
+        "github": "https://github.com/gael-kabore",
+        "linkedin": "https://linkedin.com/in/gael-kabore",
+        "email": "vp@lug-css.com"
+      },
+      "order": 2
+    },
+    {
+      "id": "secretary",
+      "name": "Lauren Djoua",
+      "role": "Secretary",
+      "pronouns": "she/her",
+      "bio": "Second-year CS student with strong organizational skills. Handles meeting minutes, documentation, society records, and communication with university administration.",
+      "photo": "/images/exec/lauren-djoua.jpg",
+      "social": {
+        "github": "https://github.com/lauren-djoua",
+        "linkedin": "https://linkedin.com/in/lauren-djoua",
+        "email": "secretary@lug-css.com"
+      },
+      "order": 3
+    },
+    {
+      "id": "treasurer",
+      "name": "Olayemi Olumuyi",
+      "role": "Treasurer",
+      "pronouns": "he/him",
+      "bio": "Final-year student managing society finances, sponsorships, and budget planning. Ensures transparent financial reporting and secures funding for events.",
+      "photo": "/images/exec/olayemi-olumuyi.jpg",
+      "social": {
+        "github": "https://github.com/olayemi-olumuyi",
+        "linkedin": "https://linkedin.com/in/olayemi-olumuyi",
+        "email": "treasurer@lug-css.com"
+      },
+      "order": 4
+    },
+    {
+      "id": "education-officer",
+      "name": "Kwame Asante",
+      "role": "Education Officer",
+      "pronouns": "he/him",
+      "bio": "Third-year student passionate about peer learning. Designs and delivers workshops, manages learning resources, and coordinates study groups for CS courses.",
+      "photo": "/images/exec/kwame-asante.jpg",
+      "social": {
+        "github": "https://github.com/kwame-asante",
+        "linkedin": "https://linkedin.com/in/kwame-asante",
+        "email": "education@lug-css.com"
+      },
+      "order": 5
+    },
+    {
+      "id": "events-officer",
+      "name": "Ama Serwaa",
+      "role": "Events Officer",
+      "pronouns": "she/her",
+      "bio": "Second-year student who loves bringing people together. Plans hackathons, tech talks, game nights, and social events. Creative problem solver.",
+      "photo": "/images/exec/ama-serwaa.jpg",
+      "social": {
+        "github": "https://github.com/ama-serwaa",
+        "linkedin": "https://linkedin.com/in/ama-serwaa",
+        "email": "events@lug-css.com"
+      },
+      "order": 6
+    },
+    {
+      "id": "tech-officer",
+      "name": "Kofi Mensah",
+      "role": "Technical Officer",
+      "pronouns": "he/him",
+      "bio": "Final-year student maintaining the society's digital infrastructure. Website, Discord bot, deployment pipelines, and technical support for events.",
+      "photo": "/images/exec/kofi-mensah.jpg",
+      "social": {
+        "github": "https://github.com/kofi-mensah",
+        "linkedin": "https://linkedin.com/in/kofi-mensah",
+        "email": "tech@lug-css.com"
+      },
+      "order": 7
+    },
+    {
+      "id": "social-officer",
+      "name": "Abena Osei",
+      "role": "Social Media Officer",
+      "pronouns": "she/her",
+      "bio": "Second-year student managing CSS's online presence. Creates content for Instagram, Twitter, LinkedIn, and Discord. Photography and design enthusiast.",
+      "photo": "/images/exec/abena-osei.jpg",
+      "social": {
+        "github": "https://github.com/abena-osei",
+        "linkedin": "https://linkedin.com/in/abena-osei",
+        "instagram": "https://instagram.com/abena.osei",
+        "email": "social@lug-css.com"
+      },
+      "order": 8
+    },
+    {
+      "id": "welfare-officer",
+      "name": "Yaw Boakye",
+      "role": "Welfare Officer",
+      "pronouns": "he/him",
+      "bio": "Third-year student dedicated to member wellbeing. Confidential point of contact for concerns, organizes mental health breaks, and liaises with university support services.",
+      "photo": "/images/exec/yaw-boakye.jpg",
+      "social": {
+        "github": "https://github.com/yaw-boakye",
+        "linkedin": "https://linkedin.com/in/yaw-boakye",
+        "email": "welfare@lug-css.com"
+      },
+      "order": 9
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "game-night-december",
+  "title": "CSS Game Night: Code & Controllers",
+  "date": "2024-12-05",
+  "time": "18:00",
+  "location": "Student Lounge, Block A",
+  "category": "Social",
+  "description": "Unwind before exams with board games, console gaming, coding challenges, and free pizza. No coding experience needed — just bring your curiosity!",
+  "longDescription": "Take a break from studying and join us for a relaxed evening of fun and games. We'll have:\n\n**Gaming Stations:**\n- Nintendo Switch (Mario Kart, Smash Bros, etc.)\n- PS5 (FIFA, racing games)\n- PC LAN setup (Valorant, Among Us, Minecraft)\n- Board games (Catan, Codenames, Chess, Uno)\n\n**Coding Challenges:**\n- 30-minute \"Code Golf\" competition\n- \"Debug This\" puzzle station\n- Beginner-friendly Python mini-projects\n\n**Food & Drinks:**\n- Pizza (vegetarian options available)\n- Soft drinks and water\n- Snacks\n\n**Dress Code:** Casual. Bring a friend!",
+  "image": "/images/events/game-night.jpg",
+  "rsvpLink": "https://forms.gle/game-night-dec-2024",
+  "capacity": 80,
+  "tags": ["social", "gaming", "food", "relax", "beginner-friendly"],
+  "resources": [],
+  "organizers": ["social-officer", "events-officer"],
+  "status": "upcoming"
+}

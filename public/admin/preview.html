@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preview - LUG CSS</title>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    CMS.registerPreviewTemplate('events', function(props) {
+      const entry = props.entry.get('data').toJS();
+      return React.createElement('div', { className: 'p-8 max-w-4xl mx-auto' }, [
+        React.createElement('a', { href: '/events', className: 'text-primary-600 hover:underline mb-4 inline-block' }, '← Back to Events'),
+        React.createElement('h1', { className: 'text-3xl font-bold mb-4' }, entry.title),
+        React.createElement('div', { className: 'flex flex-wrap gap-4 text-gray-600 mb-6' }, [
+          React.createElement('span', { key: 'date' }, `📅 ${entry.date}`),
+          React.createElement('span', { key: 'time' }, `🕐 ${entry.time}`),
+          React.createElement('span', { key: 'location' }, `📍 ${entry.location}`),
+          React.createElement('span', { key: 'category' }, entry.category),
+        ]),
+        entry.image && React.createElement('img', { key: 'image', src: entry.image, alt: entry.title, className: 'w-full rounded-lg mb-6' }),
+        React.createElement('div', { key: 'desc', className: 'prose dark:prose-invert', dangerouslySetInnerHTML: { __html: entry.longDescription || entry.description } }),
+      ]);
+    });
+
+    CMS.registerPreviewTemplate('workshops', function(props) {
+      const entry = props.entry.get('data').toJS();
+      return React.createElement('div', { className: 'p-8 max-w-4xl mx-auto' }, [
+        React.createElement('a', { href: '/workshops', className: 'text-primary-600 hover:underline mb-4 inline-block' }, '← Back to Workshops'),
+        React.createElement('h1', { className: 'text-3xl font-bold mb-4' }, entry.title),
+        React.createElement('div', { className: 'flex flex-wrap gap-4 text-gray-600 mb-6' }, [
+          React.createElement('span', { key: 'date' }, `📅 ${entry.date}`),
+          React.createElement('span', { key: 'time' }, `🕐 ${entry.time} (${entry.duration})`),
+          React.createElement('span', { key: 'location' }, `📍 ${entry.location}`),
+          React.createElement('span', { key: 'level' }, entry.level),
+        ]),
+        entry.image && React.createElement('img', { key: 'image', src: entry.image, alt: entry.title, className: 'w-full rounded-lg mb-6' }),
+        React.createElement('div', { key: 'desc', className: 'prose dark:prose-invert', dangerouslySetInnerHTML: { __html: entry.longDescription || entry.description } }),
+      ]);
+    });
+
+    CMS.registerPreviewTemplate('executives', function(props) {
+      const entry = props.entry.get('data').toJS();
+      return React.createElement('div', { className: 'p-8 max-w-4xl mx-auto' }, [
+        React.createElement('h1', { className: 'text-3xl font-bold mb-4' }, `${entry.academicYear} Executive Committee`),
+        React.createElement('div', { className: 'grid gap-6 md:grid-cols-2 lg:grid-cols-3' }, entry.executives.map((exec) =>
+          React.createElement('div', { key: exec.id, className: 'border rounded-lg p-4 text-center' }, [
+            exec.photo && React.createElement('img', { key: 'photo', src: exec.photo, alt: exec.name, className: 'w-32 h-32 mx-auto rounded-full object-cover mb-4' }),
+            React.createElement('h3', { key: 'name', className: 'font-semibold text-lg' }, exec.name),
+            React.createElement('p', { key: 'role', className: 'text-primary-600' }, exec.role),
+            React.createElement('p', { key: 'bio', className: 'text-sm text-gray-600 mt-2' }, exec.bio),
+          ])
+        )),
+      ]);
+    });
+  </script>
+</body>
+</html>

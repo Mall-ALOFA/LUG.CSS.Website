@@ -1,0 +1,25 @@
+{
+  "slug": "git-github-workshop",
+  "title": "Git & GitHub Fundamentals",
+  "date": "2024-10-22",
+  "time": "16:00",
+  "duration": "2 hours",
+  "location": "CS Lab 2, Block B",
+  "category": "Workshop",
+  "level": "Beginner",
+  "description": "Master version control with Git and collaboration on GitHub. Essential skills for every developer. Hands-on exercises included.",
+  "longDescription": "Version control is the backbone of modern software development. This workshop covers everything you need to start using Git and GitHub confidently.\n\n**What You'll Learn:**\n- What is version control and why it matters\n- Git basics: init, add, commit, status, log\n- Branching and merging strategies\n- Working with remotes: push, pull, fetch\n- GitHub workflows: forks, pull requests, code review\n- Resolving merge conflicts\n- Best practices for commit messages\n- GitHub Pages for free hosting\n\n**Prerequisites:**\n- Laptop with Git installed (we'll help at the start)\n- GitHub account (free)\n- No prior experience needed\n\n**Hands-On Exercises:**\n1. Initialize a repo and make your first commit\n2. Create branches for features\n3. Open a pull request and review code\n4. Resolve a simulated merge conflict\n5. Deploy a simple site to GitHub Pages\n\n**Materials Provided:**\n- Slide deck (PDF)\n- Cheat sheet (printed & digital)\n- Practice repository\n- Video recording (posted after)",
+  "image": "/images/workshops/git-github.jpg",
+  "registrationLink": "https://forms.gle/git-github-workshop",
+  "capacity": 40,
+  "instructor": "Tech Officer",
+  "tags": ["git", "github", "version-control", "beginner", "essential-skills"],
+  "resources": [
+    { "title": "Workshop Slides", "url": "/documents/git-github-slides.pdf", "type": "pdf" },
+    { "title": "Git Cheat Sheet", "url": "/documents/git-cheatsheet.pdf", "type": "pdf" },
+    { "title": "Practice Repo", "url": "https://github.com/LUG-CSS/git-practice", "type": "github" },
+    { "title": "Recording", "url": "https://youtube.com/watch?v=example", "type": "video" }
+  ],
+  "series": "Developer Fundamentals",
+  "status": "completed"
+}

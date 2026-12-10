@@ -1,0 +1,21 @@
+{
+  "slug": "tech-talk-ai-future",
+  "title": "Tech Talk: The Future of AI in Africa",
+  "date": "2024-11-20",
+  "time": "17:00",
+  "location": "Auditorium, Main Campus",
+  "category": "Talk",
+  "description": "Join us for an inspiring talk on how artificial intelligence is transforming industries across Africa, featuring industry leaders from Google, Microsoft, and local AI startups.",
+  "longDescription": "Artificial Intelligence is no longer a futuristic concept — it's reshaping healthcare, agriculture, finance, and education across the African continent today. In this Tech Talk, we bring together thought leaders who are building the AI ecosystem in Ghana and beyond.\n\n**Speakers:**\n- **Dr. Ama Serwah** — Research Scientist, Google AI Accra\n- **Kwame Osei** — Founder, Nokwari AI (AgriTech startup)\n- **Prof. John Mensah** — Head of CS Department, Lancaster University Ghana\n\n**Topics Covered:**\n- Current state of AI research in Africa\n- Opportunities for African developers in the global AI market\n- Building AI solutions for local challenges\n- Career paths in Machine Learning and Data Science\n- Ethical AI development in African contexts\n\n**Format:**\n- 30 min keynote presentations\n- 30 min panel discussion\n- 15 min audience Q&A\n- Networking reception with light refreshments",
+  "image": "/images/events/tech-talk-ai.jpg",
+  "rsvpLink": "https://forms.gle/tech-talk-ai-2024",
+  "capacity": 150,
+  "tags": ["ai", "machine-learning", "career", "networking", "industry"],
+  "resources": [
+    { "title": "Speaker Slides", "url": "/documents/ai-tech-talk-slides.pdf", "type": "pdf" },
+    { "title": "Recording", "url": "https://youtube.com/watch?v=example", "type": "video" },
+    { "title": "AI Resources for Beginners", "url": "/resources/ai-learning-path.md", "type": "link" }
+  ],
+  "organizers": ["education-officer", "president"],
+  "status": "upcoming"
+}

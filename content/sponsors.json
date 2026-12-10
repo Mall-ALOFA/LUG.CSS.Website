@@ -1,0 +1,64 @@
+{
+  "tiers": [
+    {
+      "name": "Platinum",
+      "color": "from-yellow-400 to-yellow-600",
+      "sponsors": [
+        {
+          "name": "TechCorp Ghana",
+          "logo": "/images/sponsors/techcorp.png",
+          "website": "https://techcorp.gh",
+          "description": "Leading software development and IT consulting firm"
+        }
+      ]
+    },
+    {
+      "name": "Gold",
+      "color": "from-amber-400 to-amber-600",
+      "sponsors": [
+        {
+          "name": "DataFlow Systems",
+          "logo": "/images/sponsors/dataflow.png",
+          "website": "https://dataflow.systems",
+          "description": "Data analytics and cloud infrastructure specialists"
+        },
+        {
+          "name": "CodeCraft Academy",
+          "logo": "/images/sponsors/codecraft.png",
+          "website": "https://codecraft.academy",
+          "description": "Programming bootcamps and developer training"
+        }
+      ]
+    },
+    {
+      "name": "Silver",
+      "color": "from-gray-400 to-gray-600",
+      "sponsors": [
+        {
+          "name": "DevHub Accra",
+          "logo": "/images/sponsors/devhub.png",
+          "website": "https://devhub.accra.gh",
+          "description": "Co-working space and developer community hub"
+        }
+      ]
+    },
+    {
+      "name": "Community Partners",
+      "color": "from-blue-400 to-blue-600",
+      "sponsors": [
+        {
+          "name": "Lancaster University Ghana",
+          "logo": "/images/sponsors/lug.png",
+          "website": "https://lancaster.edu.gh",
+          "description": "Our university partner and home campus"
+        },
+        {
+          "name": "Google Developer Groups Accra",
+          "logo": "/images/sponsors/gdg.png",
+          "website": "https://gdg.community.dev/gdg-accra/",
+          "description": "Developer community for Google technologies"
+        }
+      ]
+    }
+  ]
+}
