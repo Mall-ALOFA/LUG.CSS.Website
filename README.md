@@ -1,6 +1,33 @@
-# LUG CSS Website
+# CSS Society Website — Lancaster University Ghana
 
 The official website of the **Computer Science Society (CSS)** at **Lancaster University Ghana**.
+
+## About the project
+
+This repository holds the website for our society. It is a group project: society members work on it together to give the CSS a proper home online.
+
+The website should:
+
+- **Introduce the society**: who we are, what we do and how to join.
+- **Show events and activities**: upcoming and past events, hackathons, talks and socials.
+- **List workshops**: topics, dates, materials and how to register.
+- **Present the executives**: photos, names, roles and short bios of the current committee.
+- **Be easy to edit**: future committees must be able to update events, workshops and executives without rewriting the site.
+- **Be well structured**: clean, readable code that works on phones as well as computers.
+
+## Pages
+
+| Page | Contents |
+|------|----------|
+| Home | Welcome message, highlights, next upcoming event, call to join |
+| About | Society mission, history, what members get out of it |
+| Events & Activities | Upcoming and past events with dates, places and photos |
+| Workshops | Workshop list, descriptions, slides/resources, sign-up links |
+| ETC Lab | Lab equipment inventory with categories, filtering (116+ items) |
+| Executives | Committee members with photos, roles and contact links |
+| Contact / Join | Email, social media links, membership form or link |
+
+---
 
 Built with **Next.js 14**, **TypeScript**, **Tailwind CSS**. Content managed via **JSON files** (edit on GitHub → auto-deploys to Vercel).
 
@@ -28,13 +55,13 @@ src/
 ├── app/                    # Next.js App Router pages
 │   ├── page.tsx           # Home page
 │   ├── about/             # About page
-│   ├── etc-lab/           # ETC Lab equipment page (NEW!)
+│   ├── etc-lab/           # ETC Lab equipment page
 │   ├── events/            # Events list & detail pages
 │   ├── workshops/         # Workshops list & detail pages
 │   ├── executives/        # Executive committee page
 │   ├── contact/           # Contact & support page
 │   ├── documents/         # Documents & resources page
-│   └── admin/             # Decap CMS admin (optional, not used currently)
+│   └── admin/             # Decap CMS admin (optional)
 ├── components/
 │   ├── ui/                # Reusable UI components (Button, Card, Badge, Logo)
 │   ├── layout/            # Header, Footer
@@ -235,8 +262,10 @@ MIT License — feel free to use for your own society!
 
 - **Technical Issues**: Create a GitHub Issue
 - **Content Updates**: Edit JSON files on GitHub
-- **General Questions**: mallo.alofa@gmail.com
+- **General Questions**: css@lancaster.edu.gh
 
 ---
 
-Built by the CSS Technical Team at Lancaster University Ghana
+## Team
+
+Built by **Gael Kabore, Alofa Mallory, Olayemi Olumuyi, and Lauren Djoua** at Lancaster University Ghana.
