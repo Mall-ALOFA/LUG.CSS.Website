@@ -1,0 +1,11 @@
+{
+  "slug": "esp32-wroom-30pin",
+  "name": "ESP32 WROOM 30-pin with Cable",
+  "category": "Sensors & Modules",
+  "model": "ESP32 WROOM",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "ESP32 WROOM 30-pin development board with cable",
+  "condition": "new"
+}

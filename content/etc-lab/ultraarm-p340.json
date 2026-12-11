@@ -1,0 +1,11 @@
+{
+  "slug": "ultraarm-p340",
+  "name": "UltraArm P340",
+  "category": "Robotics & AI",
+  "model": "UltraArm P340",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "High-precision robotic arm for precision tasks",
+  "condition": "new"
+}

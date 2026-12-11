@@ -1,0 +1,11 @@
+{
+  "slug": "dell-optiplex-micro",
+  "name": "Dell OptiPlex Micro",
+  "category": "Electronics & Prototyping",
+  "model": "OptiPlex Micro",
+  "quantity": 12,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Compact desktop PCs for lab workstations",
+  "condition": "good"
+}

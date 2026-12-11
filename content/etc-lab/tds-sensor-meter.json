@@ -1,0 +1,10 @@
+{
+  "slug": "tds-sensor-meter",
+  "name": "Analog TDS Sensor Meter with Waterproof Probe",
+  "category": "Sensors & Modules",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Total Dissolved Solids sensor for water quality",
+  "condition": "new"
+}

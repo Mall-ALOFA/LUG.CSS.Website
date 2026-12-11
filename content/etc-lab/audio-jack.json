@@ -1,0 +1,10 @@
+{
+  "slug": "audio-jack",
+  "name": "Audio Jack",
+  "category": "Components & Parts",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "3.5mm audio jack connector (stereo)",
+  "condition": "new"
+}

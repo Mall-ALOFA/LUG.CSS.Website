@@ -1,0 +1,11 @@
+{
+  "slug": "mq-gas-sensor",
+  "name": "MQ Gas Sensor",
+  "category": "Sensors & Modules",
+  "model": "MQ Series",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "MQ series gas sensor (MQ2, MQ3, MQ5, MQ7, MQ135)",
+  "condition": "new"
+}

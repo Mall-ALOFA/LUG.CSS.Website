@@ -1,0 +1,10 @@
+{
+  "slug": "type-c-usb-dongle",
+  "name": "Type-C to USB Dongle",
+  "category": "Tools & Consumables",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "USB-C to USB-A adapter dongle",
+  "condition": "new"
+}

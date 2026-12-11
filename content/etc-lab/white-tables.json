@@ -1,0 +1,10 @@
+{
+  "slug": "white-tables",
+  "name": "White Lab Tables",
+  "category": "Furniture & Infrastructure",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "White work tables for lab stations",
+  "condition": "good"
+}

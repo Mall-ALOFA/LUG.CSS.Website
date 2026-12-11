@@ -1,0 +1,10 @@
+{
+  "slug": "ai-interactive-display",
+  "name": "AI Interactive Display",
+  "category": "Displays & Visuals",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Interactive touchscreen display for AI demonstrations",
+  "condition": "new"
+}

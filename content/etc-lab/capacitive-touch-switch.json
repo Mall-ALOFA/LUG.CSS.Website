@@ -1,0 +1,10 @@
+{
+  "slug": "capacitive-touch-switch",
+  "name": "Capacitive Touch Switch",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Capacitive touch sensor module (TTP223 or similar)",
+  "condition": "new"
+}

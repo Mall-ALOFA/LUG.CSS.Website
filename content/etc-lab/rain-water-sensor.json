@@ -1,0 +1,10 @@
+{
+  "slug": "rain-water-sensor",
+  "name": "Rain Water Sensor",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Rain/water detection sensor module",
+  "condition": "new"
+}

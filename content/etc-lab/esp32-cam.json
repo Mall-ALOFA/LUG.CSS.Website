@@ -1,0 +1,11 @@
+{
+  "slug": "esp32-cam",
+  "name": "ESP32 CAM",
+  "category": "Sensors & Modules",
+  "model": "ESP32 CAM",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "ESP32 with camera module for computer vision projects",
+  "condition": "new"
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "swivel-chairs",
+  "name": "Swivel Chairs",
+  "category": "Furniture & Infrastructure",
+  "quantity": 28,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Office swivel chairs for computer stations",
+  "condition": "good"
+}

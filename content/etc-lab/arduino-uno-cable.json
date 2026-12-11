@@ -1,0 +1,11 @@
+{
+  "slug": "arduino-uno-cable",
+  "name": "Arduino Uno USB Cable",
+  "category": "Tools & Consumables",
+  "model": "Arduino Uno",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "USB Type-A to Type-B cable for Arduino Uno",
+  "condition": "good"
+}

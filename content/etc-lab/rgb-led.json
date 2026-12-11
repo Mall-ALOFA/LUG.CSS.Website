@@ -1,0 +1,10 @@
+{
+  "slug": "rgb-led",
+  "name": "RGB LED",
+  "category": "Components & Parts",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Addressable RGB LED (WS2812 or similar)",
+  "condition": "new"
+}

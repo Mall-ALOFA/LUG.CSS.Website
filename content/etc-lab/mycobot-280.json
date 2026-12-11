@@ -1,0 +1,11 @@
+{
+  "slug": "mycobot-280",
+  "name": "myCobot 280",
+  "category": "Robotics & AI",
+  "model": "myCobot 280",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Compact 6-axis collaborative robot arm",
+  "condition": "new"
+}

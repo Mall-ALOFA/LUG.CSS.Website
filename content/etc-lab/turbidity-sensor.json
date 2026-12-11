@@ -1,0 +1,10 @@
+{
+  "slug": "turbidity-sensor",
+  "name": "Turbidity Sensor",
+  "category": "Sensors & Modules",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Water turbidity sensor for environmental monitoring",
+  "condition": "new"
+}

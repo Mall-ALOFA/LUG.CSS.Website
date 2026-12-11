@@ -1,0 +1,10 @@
+{
+  "slug": "trimpot-with-knob",
+  "name": "Trimpot with Knob",
+  "category": "Components & Parts",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Adjustable potentiometer with knob (10k typical)",
+  "condition": "new"
+}

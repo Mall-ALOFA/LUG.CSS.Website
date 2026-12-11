@@ -1,0 +1,10 @@
+{
+  "slug": "push-button",
+  "name": "Push Button",
+  "category": "Components & Parts",
+  "quantity": 50,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Tactile push button switches (6x6mm)",
+  "condition": "new"
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "fingerprint-sensor",
+  "name": "Fingerprint Sensor",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Capacitive fingerprint recognition module",
+  "condition": "new"
+}

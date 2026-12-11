@@ -1,0 +1,11 @@
+{
+  "slug": "ds18b20-ky001",
+  "name": "DS18B20 Temperature Sensor Module (KY001)",
+  "category": "Sensors & Modules",
+  "model": "DS18B20 / KY001",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Temperature sensor module with Keyes board (3-pin)",
+  "condition": "new"
+}

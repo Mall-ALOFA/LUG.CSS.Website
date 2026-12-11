@@ -1,0 +1,10 @@
+{
+  "slug": "stepper-motor",
+  "name": "Stepper Motor",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Stepper motor for precise position control",
+  "condition": "new"
+}

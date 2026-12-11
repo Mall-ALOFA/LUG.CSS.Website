@@ -1,0 +1,12 @@
+{
+  "slug": "voltera-v-one",
+  "name": "Voltera V One",
+  "category": "Electronics & Prototyping",
+  "model": "V One",
+  "serialNo": "V1-07-3064-240",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "PCB printer for rapid prototyping of circuit boards",
+  "condition": "new"
+}

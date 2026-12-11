@@ -1,0 +1,10 @@
+{
+  "slug": "gsm-gprs-module",
+  "name": "GSM/GPRS Module",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "SIM800/900 GSM/GPRS communication module",
+  "condition": "new"
+}

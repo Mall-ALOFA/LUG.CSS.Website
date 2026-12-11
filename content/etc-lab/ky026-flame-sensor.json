@@ -1,0 +1,11 @@
+{
+  "slug": "ky026-flame-sensor",
+  "name": "KY-026 Flame Sensor Module",
+  "category": "Sensors & Modules",
+  "model": "KY-026",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Infrared flame detection sensor for Arduino",
+  "condition": "new"
+}

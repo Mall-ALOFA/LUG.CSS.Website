@@ -1,0 +1,10 @@
+{
+  "slug": "active-buzzer",
+  "name": "Active Buzzer",
+  "category": "Components & Parts",
+  "quantity": 7,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Active buzzer module (5V, built-in oscillator)",
+  "condition": "new"
+}

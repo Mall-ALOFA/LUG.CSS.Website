@@ -1,0 +1,10 @@
+{
+  "slug": "containers",
+  "name": "Storage Containers",
+  "category": "Tools & Consumables",
+  "quantity": 60,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Plastic storage containers for component organization",
+  "condition": "good"
+}

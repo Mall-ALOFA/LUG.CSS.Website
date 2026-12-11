@@ -1,0 +1,12 @@
+{
+  "slug": "flashforge-creator-4",
+  "name": "Flashforge Creator 4",
+  "category": "3D Printing",
+  "model": "Creator 4",
+  "serialNo": "MOID9100041",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Professional dual-extruder 3D printer",
+  "condition": "new"
+}

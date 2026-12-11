@@ -1,0 +1,11 @@
+{
+  "slug": "mycobot-320-m5",
+  "name": "myCobot 320 M5",
+  "category": "Robotics & AI",
+  "model": "myCobot 320 M5",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Larger 6-axis collaborative robot arm with M5Stack",
+  "condition": "new"
+}

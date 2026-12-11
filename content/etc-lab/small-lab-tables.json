@@ -1,0 +1,10 @@
+{
+  "slug": "small-lab-tables",
+  "name": "Small Lab Tables",
+  "category": "Furniture & Infrastructure",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Small work tables for equipment",
+  "condition": "good"
+}

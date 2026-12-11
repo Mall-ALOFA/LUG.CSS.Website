@@ -1,0 +1,11 @@
+{
+  "slug": "esp32-dev-board",
+  "name": "ESP32 Development Board 38-pin",
+  "category": "Sensors & Modules",
+  "model": "ESP32",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "ESP32 38-pin dev board with WiFi + Bluetooth",
+  "condition": "new"
+}

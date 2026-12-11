@@ -1,0 +1,10 @@
+{
+  "slug": "soil-moisture-sensor",
+  "name": "Soil Moisture Sensor",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Capacitive soil moisture sensor (corrosion resistant)",
+  "condition": "new"
+}

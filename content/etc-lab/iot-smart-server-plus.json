@@ -1,0 +1,11 @@
+{
+  "slug": "iot-smart-server-plus",
+  "name": "IoT Smart Server Plus",
+  "category": "Electronics & Prototyping",
+  "model": "Smart Server Plus",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "IoT server for smart device management",
+  "condition": "new"
+}

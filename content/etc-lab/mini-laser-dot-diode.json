@@ -1,0 +1,10 @@
+{
+  "slug": "mini-laser-dot-diode",
+  "name": "Mini Laser Dot Diode",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Laser diode module for alignment and sensing",
+  "condition": "new"
+}

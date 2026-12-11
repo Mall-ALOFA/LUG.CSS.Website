@@ -1,0 +1,10 @@
+{
+  "slug": "mouse-and-keyboards",
+  "name": "Mouse and Keyboards",
+  "category": "Furniture & Infrastructure",
+  "quantity": 15,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Standard computer peripherals for lab PCs",
+  "condition": "good"
+}

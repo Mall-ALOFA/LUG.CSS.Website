@@ -1,0 +1,10 @@
+{
+  "slug": "passive-ir-sensor",
+  "name": "Passive IR Sensor (PIR)",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Passive infrared motion detector",
+  "condition": "new"
+}

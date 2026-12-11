@@ -1,0 +1,11 @@
+{
+  "slug": "unitree-go2-edu",
+  "name": "Unitree Go2 EDU",
+  "category": "Robotics & AI",
+  "model": "Go2 EDU",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Quadruped robot for education and research",
+  "condition": "new"
+}

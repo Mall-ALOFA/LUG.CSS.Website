@@ -1,0 +1,10 @@
+{
+  "slug": "ir-remote-control",
+  "name": "IR Remote Control",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Infrared remote control for IR communication projects",
+  "condition": "new"
+}

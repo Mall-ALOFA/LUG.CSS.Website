@@ -1,0 +1,11 @@
+{
+  "slug": "hc05-bluetooth",
+  "name": "HC-05 Bluetooth Module",
+  "category": "Sensors & Modules",
+  "model": "HC-05",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Bluetooth 2.0 serial communication module",
+  "condition": "new"
+}

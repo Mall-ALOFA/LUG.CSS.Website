@@ -1,0 +1,10 @@
+{
+  "slug": "workbench",
+  "name": "Workbench",
+  "category": "Furniture & Infrastructure",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Main workbench for assembly and testing",
+  "condition": "good"
+}

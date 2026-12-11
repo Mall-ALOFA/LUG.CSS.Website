@@ -1,0 +1,10 @@
+{
+  "slug": "cctv-cameras",
+  "name": "CCTV Cameras",
+  "category": "Furniture & Infrastructure",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Security cameras for lab monitoring",
+  "condition": "good"
+}

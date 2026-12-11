@@ -1,0 +1,11 @@
+{
+  "slug": "lcd-20x4-i2c",
+  "name": "20x4 I2C LCD Display",
+  "category": "Displays & Visuals",
+  "model": "20x4 I2C",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "20 character x 4 line I2C LCD with backpack",
+  "condition": "new"
+}

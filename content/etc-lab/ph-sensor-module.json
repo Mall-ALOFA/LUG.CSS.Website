@@ -1,0 +1,10 @@
+{
+  "slug": "ph-sensor-module",
+  "name": "pH Sensor Module + BNC Electrode Probe",
+  "category": "Sensors & Modules",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "pH sensor with BNC connector and waterproof probe",
+  "condition": "new"
+}

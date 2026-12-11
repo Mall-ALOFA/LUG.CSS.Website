@@ -1,0 +1,11 @@
+{
+  "slug": "ldr-photosensitive-module",
+  "name": "4-pin LDR Photosensitive Sensor Module",
+  "category": "Sensors & Modules",
+  "model": "4-pin LDR",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Light-dependent resistor sensor module (4-pin)",
+  "condition": "new"
+}

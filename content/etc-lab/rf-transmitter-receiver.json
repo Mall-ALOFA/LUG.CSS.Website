@@ -1,0 +1,10 @@
+{
+  "slug": "rf-transmitter-receiver",
+  "name": "RF Transmitter/Receiver",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "433MHz RF transmitter and receiver pair",
+  "condition": "new"
+}

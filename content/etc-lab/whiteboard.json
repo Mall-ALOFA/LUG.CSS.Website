@@ -1,0 +1,10 @@
+{
+  "slug": "whiteboard",
+  "name": "Whiteboard",
+  "category": "Furniture & Infrastructure",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Large wall-mounted whiteboard",
+  "condition": "good"
+}

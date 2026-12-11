@@ -1,0 +1,11 @@
+{
+  "slug": "esp32-30pin-adapter",
+  "name": "ESP32 30-Pin Terminal Adapter",
+  "category": "Sensors & Modules",
+  "model": "ESP32 30-Pin",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Breakout adapter for ESP32 30-pin module",
+  "condition": "new"
+}

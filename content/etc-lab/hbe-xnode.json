@@ -1,0 +1,11 @@
+{
+  "slug": "hbe-xnode",
+  "name": "HBE Xnode",
+  "category": "Electronics & Prototyping",
+  "model": "HBE Xnode",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "IoT node for sensor networks",
+  "condition": "new"
+}

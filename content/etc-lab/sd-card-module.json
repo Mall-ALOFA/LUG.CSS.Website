@@ -1,0 +1,10 @@
+{
+  "slug": "sd-card-module",
+  "name": "SD Card Read/Write Module",
+  "category": "Sensors & Modules",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "MicroSD card adapter module for SPI communication",
+  "condition": "new"
+}

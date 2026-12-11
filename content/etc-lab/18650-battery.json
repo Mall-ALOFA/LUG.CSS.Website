@@ -1,0 +1,11 @@
+{
+  "slug": "18650-battery",
+  "name": "3.7V 18650 Li-ion Battery",
+  "category": "Components & Parts",
+  "model": "18650 / 2550mAh",
+  "quantity": 40,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "3.7V 18650 lithium-ion battery (2550mAh)",
+  "condition": "new"
+}

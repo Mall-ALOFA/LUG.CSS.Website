@@ -1,0 +1,11 @@
+{
+  "slug": "raspberry-pi-4",
+  "name": "Raspberry Pi 4",
+  "category": "Electronics & Prototyping",
+  "model": "Pi 4",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Single-board computer for IoT and edge computing",
+  "condition": "good"
+}

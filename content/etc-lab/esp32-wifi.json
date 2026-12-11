@@ -1,0 +1,11 @@
+{
+  "slug": "esp32-wifi",
+  "name": "ESP32 WiFi Module",
+  "category": "Sensors & Modules",
+  "model": "ESP32",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "ESP32 WiFi + Bluetooth development module",
+  "condition": "new"
+}

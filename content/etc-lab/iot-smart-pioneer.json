@@ -1,0 +1,11 @@
+{
+  "slug": "iot-smart-pioneer",
+  "name": "IoT Smart Pioneer",
+  "category": "Electronics & Prototyping",
+  "model": "Smart Pioneer",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "IoT development kit for beginners",
+  "condition": "new"
+}

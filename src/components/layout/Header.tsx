@@ -11,6 +11,7 @@ const navigation = [
   { name: 'About', href: '/about' },
   { name: 'Events', href: '/events' },
   { name: 'Workshops', href: '/workshops' },
+  { name: 'ETC Lab', href: '/etc-lab' },
   { name: 'Executives', href: '/executives' },
   { name: 'Contact', href: '/contact' },
 ];

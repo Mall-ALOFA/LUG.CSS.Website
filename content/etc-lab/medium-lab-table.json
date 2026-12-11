@@ -1,0 +1,10 @@
+{
+  "slug": "medium-lab-table",
+  "name": "Medium Lab Table",
+  "category": "Furniture & Infrastructure",
+  "quantity": 2,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Medium-sized work table",
+  "condition": "good"
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "solenoid-door-lock",
+  "name": "12V Solenoid Door Lock",
+  "category": "Sensors & Modules",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Electromagnetic door lock for access control projects",
+  "condition": "new"
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "lcd-16x2-i2c",
+  "name": "16x2 I2C LCD Display",
+  "category": "Displays & Visuals",
+  "model": "16x2 I2C",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "16 character x 2 line I2C LCD with backpack",
+  "condition": "new"
+}

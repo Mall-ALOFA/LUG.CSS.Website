@@ -140,3 +140,34 @@ export interface NavItem {
   href: string;
   children?: NavItem[];
 }
+
+export interface EtcLabEquipment {
+  slug: string;
+  name: string;
+  category?: string;
+  model?: string;
+  serialNo?: string;
+  quantity: number;
+  location?: string;
+  tagRef?: string;
+  description?: string;
+  remark?: string;
+  isConsumable?: 'YES' | 'NO' | 'yes' | 'no' | boolean;
+  image?: string;
+  status?: 'available' | 'in-use' | 'maintenance' | 'retired';
+  assignedTo?: string;
+  purchaseDate?: string;
+  condition?: 'new' | 'good' | 'fair' | 'needs-repair';
+}
+
+export type EtcLabCategory = 
+  | 'Robotics & AI'
+  | '3D Printing'
+  | 'VR/AR'
+  | 'Electronics & Prototyping'
+  | 'Tools & Consumables'
+  | 'Sensors & Modules'
+  | 'Components & Parts'
+  | 'Furniture & Infrastructure'
+  | 'Displays & Visuals'
+  | 'Other';

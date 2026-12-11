@@ -1,0 +1,10 @@
+{
+  "slug": "movable-cabinet",
+  "name": "Movable Cabinet",
+  "category": "Furniture & Infrastructure",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Mobile storage cabinet with drawers",
+  "condition": "good"
+}

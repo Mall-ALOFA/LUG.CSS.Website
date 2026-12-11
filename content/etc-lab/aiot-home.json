@@ -1,0 +1,11 @@
+{
+  "slug": "aiot-home",
+  "name": "AIoT Home",
+  "category": "Electronics & Prototyping",
+  "model": "AIoT Home",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "AIoT home automation demonstration kit",
+  "condition": "new"
+}

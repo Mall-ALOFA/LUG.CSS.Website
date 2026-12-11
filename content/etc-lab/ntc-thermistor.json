@@ -1,0 +1,10 @@
+{
+  "slug": "ntc-thermistor",
+  "name": "NTC Thermistor",
+  "category": "Components & Parts",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Negative temperature coefficient thermistor (10k typical)",
+  "condition": "new"
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "jumper-wires",
+  "name": "Jumper Wires",
+  "category": "Tools & Consumables",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Assorted jumper wires for breadboarding",
+  "condition": "good"
+}

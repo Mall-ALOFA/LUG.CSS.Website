@@ -1,0 +1,11 @@
+{
+  "slug": "water-flow-sensor",
+  "name": "Water Flow Sensor YF-S201B",
+  "category": "Sensors & Modules",
+  "model": "YF-S201B",
+  "quantity": 2,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Hall effect water flow meter (G1/2 thread)",
+  "condition": "new"
+}

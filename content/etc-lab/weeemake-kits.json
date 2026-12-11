@@ -1,0 +1,10 @@
+{
+  "slug": "weeemake-kits",
+  "name": "Weeemake Kits",
+  "category": "Tools & Consumables",
+  "quantity": 6,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Educational robotics and coding kits",
+  "condition": "new"
+}

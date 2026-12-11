@@ -1,0 +1,11 @@
+{
+  "slug": "dell-optiplex-sff",
+  "name": "Dell OptiPlex SFF",
+  "category": "Electronics & Prototyping",
+  "model": "OptiPlex SFF",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Small form factor desktop PCs",
+  "condition": "good"
+}

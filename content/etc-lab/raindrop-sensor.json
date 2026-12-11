@@ -1,0 +1,10 @@
+{
+  "slug": "raindrop-sensor",
+  "name": "Raindrop Sensor Module",
+  "category": "Sensors & Modules",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Rain detection sensor with analog/digital output",
+  "condition": "new"
+}

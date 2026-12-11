@@ -8,6 +8,8 @@ import type {
   Event,
   Workshop,
   ExecutivesData,
+  EtcLabEquipment,
+  EtcLabCategory,
 } from '@/types';
 
 const contentDir = path.join(process.cwd(), 'content');
@@ -122,4 +124,20 @@ export function getEventsByCategory(category: Event['category']): Event[] {
 
 export function getWorkshopsBySeries(series: string): Workshop[] {
   return getAllWorkshops().filter((w) => w.series === series);
+}
+
+export function getEtcLabEquipment(): EtcLabEquipment[] {
+  const equipment = readDirJsonFiles<EtcLabEquipment>('etc-lab');
+  return equipment.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+}
+
+export function getEtcLabCategories(): EtcLabCategory[] {
+  const equipment = getEtcLabEquipment();
+  const categories = new Set<string>();
+  equipment.forEach((item) => {
+    // This will be categorized client-side based on name/model
+    // But we can also store explicit categories in the data
+    if (item.category) categories.add(item.category);
+  });
+  return Array.from(categories).sort() as EtcLabCategory[];
 }

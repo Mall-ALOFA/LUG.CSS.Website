@@ -1,0 +1,10 @@
+{
+  "slug": "ir-sensor",
+  "name": "IR Sensor",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Infrared obstacle detection sensor",
+  "condition": "new"
+}

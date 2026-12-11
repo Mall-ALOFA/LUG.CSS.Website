@@ -1,0 +1,10 @@
+{
+  "slug": "air-conditioners",
+  "name": "Air Conditioners",
+  "category": "Furniture & Infrastructure",
+  "quantity": 4,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Wall-mounted AC units for climate control",
+  "condition": "good"
+}

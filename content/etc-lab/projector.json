@@ -1,0 +1,10 @@
+{
+  "slug": "projector",
+  "name": "Projector",
+  "category": "Displays & Visuals",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Ceiling-mounted projector for presentations",
+  "condition": "good"
+}

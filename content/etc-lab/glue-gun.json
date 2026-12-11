@@ -1,0 +1,10 @@
+{
+  "slug": "glue-gun",
+  "name": "Glue Gun",
+  "category": "Tools & Consumables",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Hot glue gun for rapid prototyping and assembly",
+  "condition": "good"
+}

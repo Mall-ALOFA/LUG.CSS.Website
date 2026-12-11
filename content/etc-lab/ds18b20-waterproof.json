@@ -1,0 +1,11 @@
+{
+  "slug": "ds18b20-waterproof",
+  "name": "DS18B20 Waterproof Temperature Sensor Probe",
+  "category": "Sensors & Modules",
+  "model": "DS18B20",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Waterproof digital temperature sensor (1-Wire)",
+  "condition": "new"
+}

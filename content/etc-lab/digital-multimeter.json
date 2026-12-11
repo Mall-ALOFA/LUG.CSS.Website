@@ -1,0 +1,10 @@
+{
+  "slug": "digital-multimeter",
+  "name": "Digital Multimeter",
+  "category": "Tools & Consumables",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Digital multimeter for voltage, current, and resistance measurement",
+  "condition": "good"
+}

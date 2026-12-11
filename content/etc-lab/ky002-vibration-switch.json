@@ -1,0 +1,11 @@
+{
+  "slug": "ky002-vibration-switch",
+  "name": "KY-002 Vibration Switch Module",
+  "category": "Sensors & Modules",
+  "model": "KY-002",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Shock/vibration sensor module for Arduino",
+  "condition": "new"
+}

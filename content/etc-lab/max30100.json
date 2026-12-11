@@ -1,0 +1,11 @@
+{
+  "slug": "max30100",
+  "name": "MAX30100 Pulse/Heart Rate Sensor",
+  "category": "Sensors & Modules",
+  "model": "MAX30100",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Pulse oximeter and heart rate sensor (I2C)",
+  "condition": "new"
+}

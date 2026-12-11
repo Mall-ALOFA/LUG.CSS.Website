@@ -1,0 +1,11 @@
+{
+  "slug": "neo7m-gps-module",
+  "name": "NEO-7M GPS Module",
+  "category": "Sensors & Modules",
+  "model": "NEO-7M",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "High sensitivity GPS module with 56 channels",
+  "condition": "new"
+}

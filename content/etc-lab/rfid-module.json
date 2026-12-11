@@ -1,0 +1,10 @@
+{
+  "slug": "rfid-module",
+  "name": "RFID Module",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "RFID reader/writer module (13.56 MHz)",
+  "condition": "new"
+}

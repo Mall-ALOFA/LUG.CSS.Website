@@ -1,0 +1,10 @@
+{
+  "slug": "blockchain-simulation",
+  "name": "Blockchain Simulation",
+  "category": "Electronics & Prototyping",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Hardware simulator for blockchain education",
+  "condition": "new"
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "large-lab-tables",
+  "name": "Large Lab Tables",
+  "category": "Furniture & Infrastructure",
+  "quantity": 6,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Large work tables for group projects",
+  "condition": "good"
+}

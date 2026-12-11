@@ -1,0 +1,11 @@
+{
+  "slug": "mercury-humanoid-robot-x1",
+  "name": "Mercury Humanoid Robot",
+  "category": "Robotics & AI",
+  "model": "X1",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Humanoid robot for AI and robotics research",
+  "condition": "new"
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "mc-4-0",
+  "name": "MC 4.0",
+  "category": "Electronics & Prototyping",
+  "model": "MC 4.0",
+  "quantity": 24,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Microcontroller development boards for embedded systems",
+  "condition": "new"
+}

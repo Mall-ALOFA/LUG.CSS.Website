@@ -1,0 +1,10 @@
+{
+  "slug": "potentiometer",
+  "name": "Potentiometer",
+  "category": "Components & Parts",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Rotary potentiometer (10k linear taper)",
+  "condition": "new"
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "meta-quest-3",
+  "name": "Meta Quest 3",
+  "category": "VR/AR",
+  "model": "Quest 3",
+  "quantity": 4,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Mixed reality headset for VR/AR development",
+  "condition": "new"
+}

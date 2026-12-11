@@ -1,0 +1,11 @@
+{
+  "slug": "tp4056-charger",
+  "name": "TP4056 LiPo Battery Charging Module",
+  "category": "Sensors & Modules",
+  "model": "TP4056",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "1A 3.7-4.2V LiPo charger with protection (Micro USB)",
+  "condition": "new"
+}

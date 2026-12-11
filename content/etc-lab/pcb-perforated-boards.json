@@ -1,0 +1,11 @@
+{
+  "slug": "pcb-perforated-boards",
+  "name": "Double Sided PCB Perforated Boards",
+  "category": "Tools & Consumables",
+  "model": "5 x 7 cm",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Double-sided perforated prototype boards",
+  "condition": "new"
+}

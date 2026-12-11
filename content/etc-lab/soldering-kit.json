@@ -1,0 +1,10 @@
+{
+  "slug": "soldering-kit",
+  "name": "Soldering Kit",
+  "category": "Tools & Consumables",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Complete soldering station with iron, solder, and accessories",
+  "condition": "good"
+}

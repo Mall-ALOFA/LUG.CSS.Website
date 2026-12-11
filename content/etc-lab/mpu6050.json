@@ -1,0 +1,11 @@
+{
+  "slug": "mpu6050",
+  "name": "MPU6050 Accelerometer & Gyroscope",
+  "category": "Sensors & Modules",
+  "model": "MPU6050",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "6-axis IMU (3-axis accelerometer + 3-axis gyroscope)",
+  "condition": "new"
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "solenoid-valve-12v",
+  "name": "12V G1/2 Solenoid Valve",
+  "category": "Sensors & Modules",
+  "model": "G1/2",
+  "quantity": 2,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "12V DC normally-open water flow control valve (1A)",
+  "condition": "new"
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "ultrasonic-sensor",
+  "name": "Ultrasonic Distance Sensor (HC-SR04)",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "HC-SR04 ultrasonic ranging module (2cm-400cm)",
+  "condition": "new"
+}

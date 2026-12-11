@@ -1,0 +1,11 @@
+{
+  "slug": "dht11",
+  "name": "DHT11 Temperature & Humidity Sensor",
+  "category": "Sensors & Modules",
+  "model": "DHT11",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Basic temperature and humidity sensor",
+  "condition": "new"
+}

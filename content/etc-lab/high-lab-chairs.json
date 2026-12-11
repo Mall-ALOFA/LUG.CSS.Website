@@ -1,0 +1,10 @@
+{
+  "slug": "high-lab-chairs",
+  "name": "High Lab Chairs",
+  "category": "Furniture & Infrastructure",
+  "quantity": 10,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "High stools for lab bench seating",
+  "condition": "good"
+}

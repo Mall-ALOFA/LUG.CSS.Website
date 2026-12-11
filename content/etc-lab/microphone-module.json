@@ -1,0 +1,10 @@
+{
+  "slug": "microphone-module",
+  "name": "Microphone Module",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Electret microphone amplifier module",
+  "condition": "new"
+}

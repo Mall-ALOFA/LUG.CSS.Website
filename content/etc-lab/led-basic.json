@@ -1,0 +1,10 @@
+{
+  "slug": "led-basic",
+  "name": "LED (Basic)",
+  "category": "Components & Parts",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Basic through-hole LED (various colors)",
+  "condition": "new"
+}

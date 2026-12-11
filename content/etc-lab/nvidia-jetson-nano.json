@@ -1,0 +1,11 @@
+{
+  "slug": "nvidia-jetson-nano",
+  "name": "NVIDIA Jetson Nano",
+  "category": "Robotics & AI",
+  "model": "Jetson Nano",
+  "quantity": 4,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "AI edge computing module for robotics and computer vision",
+  "condition": "new"
+}

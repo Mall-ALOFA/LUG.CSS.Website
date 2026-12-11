@@ -1,0 +1,11 @@
+{
+  "slug": "ky036-metal-touch",
+  "name": "KY-036 Metal Touch Sensor",
+  "category": "Sensors & Modules",
+  "model": "KY-036",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Capacitive touch sensor module for Arduino",
+  "condition": "new"
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "ch340-usb-ttl",
+  "name": "CH340 USB to TTL Converter",
+  "category": "Sensors & Modules",
+  "model": "CH340",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "USB to serial TTL adapter for programming",
+  "condition": "new"
+}

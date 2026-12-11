@@ -1,0 +1,11 @@
+{
+  "slug": "lm2596t-voltage-regulator",
+  "name": "LM2596T-5.0V 3A Voltage Regulator Module",
+  "category": "Sensors & Modules",
+  "model": "LM2596T-5.0V",
+  "quantity": 5,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Buck converter module fixed 5V 3A output",
+  "condition": "new"
+}

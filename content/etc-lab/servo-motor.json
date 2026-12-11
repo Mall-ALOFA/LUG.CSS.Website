@@ -1,0 +1,10 @@
+{
+  "slug": "servo-motor",
+  "name": "Servo Motor",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Standard hobby servo motor (SG90 or MG996R)",
+  "condition": "new"
+}

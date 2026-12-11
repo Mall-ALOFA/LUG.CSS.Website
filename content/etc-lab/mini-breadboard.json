@@ -1,0 +1,10 @@
+{
+  "slug": "mini-breadboard",
+  "name": "Mini Breadboard",
+  "category": "Tools & Consumables",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Small solderless breadboards for prototyping",
+  "condition": "good"
+}

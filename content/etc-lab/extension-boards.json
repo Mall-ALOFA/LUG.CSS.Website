@@ -1,0 +1,10 @@
+{
+  "slug": "extension-boards",
+  "name": "Extension Boards",
+  "category": "Furniture & Infrastructure",
+  "quantity": 3,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Power strip extension boards",
+  "condition": "good"
+}

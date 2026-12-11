@@ -1,0 +1,10 @@
+{
+  "slug": "ir-receiver",
+  "name": "IR Receiver",
+  "category": "Sensors & Modules",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "IR receiver module (TSOP38238 or similar)",
+  "condition": "new"
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "pla-filament",
+  "name": "PLA 3D Printing Filament",
+  "category": "3D Printing",
+  "model": "1.75mm / 1kg",
+  "quantity": 2,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "PLA filament for 3D printing (Black, 1kg spool)",
+  "condition": "new"
+}

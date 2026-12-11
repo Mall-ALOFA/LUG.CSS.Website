@@ -1,0 +1,11 @@
+{
+  "slug": "arduino-uno-r3",
+  "name": "Arduino Uno R3",
+  "category": "Electronics & Prototyping",
+  "model": "Uno R3",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "NO",
+  "description": "Classic Arduino development board for beginners",
+  "condition": "good"
+}

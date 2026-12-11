@@ -1,0 +1,10 @@
+{
+  "slug": "solar-panel-6v-1w",
+  "name": "6V 1W Solar Panel",
+  "category": "Components & Parts",
+  "quantity": 20,
+  "location": "ETC Lab",
+  "isConsumable": "YES",
+  "description": "Small solar panel for energy harvesting projects",
+  "condition": "new"
+}
