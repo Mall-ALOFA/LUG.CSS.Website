@@ -8,16 +8,15 @@
     "headline": "Where Code Meets Community",
     "subheadline": "Join Lancaster University Ghana's vibrant tech community. Learn new skills, build projects, attend events, and connect with fellow computer science students.",
     "primaryCTA": {
-      "text": "Join Our Discord",
-      "href": "https://discord.gg/your-invite"
-    },
-    "secondaryCTA": {
       "text": "View Events",
       "href": "/events"
+    },
+    "secondaryCTA": {
+      "text": "Contact Us",
+      "href": "/contact"
     }
   },
   "social": {
-    "discord": "https://discord.gg/your-invite",
     "github": "https://github.com/LUG-CSS",
     "linkedin": "https://linkedin.com/company/lug-css",
     "twitter": "https://twitter.com/LUG_CSS",

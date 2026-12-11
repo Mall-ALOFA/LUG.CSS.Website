@@ -64,9 +64,6 @@ export function Header() {
                 {item.name}
               </Link>
             ))}
-            <Link href="https://discord.gg/your-invite" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-gray-700 hover:text-primary-600 dark:text-gray-300 dark:hover:text-primary-400 transition-colors">
-              Discord
-            </Link>
           </div>
 
           {/* Desktop CTA */}
@@ -74,8 +71,8 @@ export function Header() {
             <Link href="/events" className="text-sm font-medium text-gray-700 hover:text-primary-600 dark:text-gray-300 dark:hover:text-primary-400 transition-colors">
               Events
             </Link>
-            <LinkButton size="sm" href="https://discord.gg/your-invite" target="_blank" rel="noopener noreferrer">
-              Join Discord
+            <LinkButton size="sm" href="/contact">
+              Contact Us
             </LinkButton>
           </div>
 
@@ -115,19 +112,11 @@ export function Header() {
                 </Link>
               ))}
               <div className="pt-2 border-t border-gray-200 dark:border-gray-700 flex flex-col gap-2">
-                <Link
-                  href="https://discord.gg/your-invite"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-base font-medium text-gray-700 hover:text-primary-600 dark:text-gray-300 dark:hover:text-primary-400 px-2 py-2"
-                >
-                  Discord
-                </Link>
                 <LinkButton className="w-full" href="/events">
                   View Events
                 </LinkButton>
-                <LinkButton variant="primary" className="w-full" href="https://discord.gg/your-invite" target="_blank" rel="noopener noreferrer">
-                  Join Discord
+                <LinkButton variant="primary" className="w-full" href="/contact">
+                  Contact Us
                 </LinkButton>
               </div>
             </div>

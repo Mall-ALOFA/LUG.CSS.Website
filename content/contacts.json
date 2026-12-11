@@ -41,20 +41,12 @@
       "description": "Quick questions via WhatsApp (Mon-Fri, 9am-5pm GMT)"
     },
     {
-      "id": "discord",
-      "type": "discord",
-      "label": "Discord Community",
-      "value": "Join Our Server",
-      "link": "https://discord.gg/your-invite",
-      "description": "Real-time chat with members, announcements, and help channels"
-    },
-    {
       "id": "office",
       "type": "location",
       "label": "Physical Office",
       "value": "Computer Science Dept, Block B, Lancaster University Ghana",
       "link": "",
-      "description": "Visit us during office hours (check Discord for times)"
+      "description": "Visit us during office hours (check our social media for times)"
     }
   ]
 }

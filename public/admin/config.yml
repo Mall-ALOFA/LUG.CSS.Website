@@ -57,7 +57,6 @@ collections:
             label: Social Links
             widget: object
             fields:
-              - { name: discord, label: Discord, widget: string }
               - { name: github, label: GitHub, widget: string }
               - { name: linkedin, label: LinkedIn, widget: string }
               - { name: twitter, label: Twitter/X, widget: string }
@@ -87,7 +86,7 @@ collections:
         widget: list
         fields:
           - { name: id, label: ID (unique), widget: string }
-          - { name: type, label: Type, widget: select, options: [email, whatsapp, discord, location] }
+          - { name: type, label: Type, widget: select, options: [email, whatsapp, location] }
           - { name: label, label: Display Label, widget: string }
           - { name: value, label: Display Value, widget: string }
           - { name: link, label: Action Link, widget: string, required: false }
