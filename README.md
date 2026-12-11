@@ -268,4 +268,4 @@ MIT License — feel free to use for your own society!
 
 ## Team
 
-Built by **Gael Kabore, Alofa Mallory, Olayemi Olumuyi, and Lauren Djoua** at Lancaster University Ghana.
+Built by **Gael Kabore, Alofa Mallory, and Olayemi Olumuyi** at Lancaster University Ghana.
