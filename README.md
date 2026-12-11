@@ -2,7 +2,7 @@
 
 The official website of the **Computer Science Society (CSS)** at **Lancaster University Ghana**.
 
-Built with **Next.js 14**, **TypeScript**, **Tailwind CSS**, and **Decap CMS** (visual content editor).
+Built with **Next.js 14**, **TypeScript**, **Tailwind CSS**. Content managed via **JSON files** (edit on GitHub → auto-deploys to Vercel).
 
 ## 🚀 Quick Start
 
@@ -21,12 +21,6 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-### Content Management (Decap CMS)
-1. Start the dev server: `npm run dev`
-2. Visit [http://localhost:3000/admin](http://localhost:3000/admin)
-3. Click "Login with GitHub" (requires repo access)
-4. Edit content visually — changes save as JSON in `/content`
-
 ## 📁 Project Structure
 
 ```
@@ -34,12 +28,13 @@ src/
 ├── app/                    # Next.js App Router pages
 │   ├── page.tsx           # Home page
 │   ├── about/             # About page
+│   ├── etc-lab/           # ETC Lab equipment page (NEW!)
 │   ├── events/            # Events list & detail pages
 │   ├── workshops/         # Workshops list & detail pages
 │   ├── executives/        # Executive committee page
 │   ├── contact/           # Contact & support page
 │   ├── documents/         # Documents & resources page
-│   └── admin/             # Decap CMS admin (git-gateway)
+│   └── admin/             # Decap CMS admin (optional, not used currently)
 ├── components/
 │   ├── ui/                # Reusable UI components (Button, Card, Badge, Logo)
 │   ├── layout/            # Header, Footer
@@ -49,33 +44,33 @@ src/
 │   └── utils.ts           # Helper functions
 ├── types/
 │   └── index.ts           # TypeScript interfaces
-content/                   # Editable content (managed by Decap CMS)
+content/                   # Editable content (JSON files)
 ├── site.json              # Site config, hero, social links, branding
-├── contacts.json          # Support contacts (email, WhatsApp, Discord, location)
+├── contacts.json          # Support contacts (email, WhatsApp, location)
 ├── sponsors.json          # Sponsor tiers and sponsors
 ├── events/                # Individual event JSON files
 ├── workshops/             # Individual workshop JSON files
+├── etc-lab/               # ETC Lab equipment (116+ JSON files!)
 └── executives/            # Executive committee per academic year
 public/
-├── admin/                 # Decap CMS config & entry point
-├── images/                # Static images (logo, events, workshops, exec photos)
+├── images/                # Static images (logo, events, workshops, exec, etc-lab)
 └── favicon.ico
 ```
 
 ## ✨ Features
 
-- **Visual CMS**: Decap CMS at `/admin` — edit content without code
-- **Git-based**: All content stored as JSON in repo (version controlled)
+- **JSON-based Content**: Edit `.json` files on GitHub → Vercel auto-deploys in ~2 min
 - **No Database**: Zero backend costs, deploys to Vercel free tier
 - **Responsive**: Mobile-first design with Tailwind CSS
 - **Accessible**: WCAG 2.1 AA compliant
 - **Type-Safe**: Full TypeScript with generated types
 - **Fast**: Static generation + ISR for optimal performance
+- **ETC Lab Page**: 116+ equipment items with categories, filtering, consumable badges
 
 ## 🎨 Customization
 
 ### Brand Colors
-Edit `content/site.json` → `brand` section, or use Decap CMS > Site Configuration.
+Edit `content/site.json` → `brand` section.
 
 Primary colors (from logo):
 - Primary: `#1E40AF` (blue)
@@ -86,65 +81,126 @@ Primary colors (from logo):
 Replace `public/images/logo.jpg` with your vectorized SVG logo (recommended: `logo.svg`).
 
 ### Content Editing
-All editable content is in `/content`:
-- **Events**: Add/edit in Decap CMS > Events, or create JSON in `content/events/`
-- **Workshops**: Decap CMS > Workshops, or `content/workshops/`
-- **Executives**: Decap CMS > Executive Committee, or `content/executives/`
-- **Contacts**: Decap CMS > Contact & Support, or `content/contacts.json`
-- **Sponsors**: Decap CMS > Sponsors, or `content/sponsors.json`
-- **Site Config**: Decap CMS > Site Configuration, or `content/site.json`
+All editable content is in `/content` — edit JSON files directly on GitHub:
+
+| Content | Location |
+|---------|----------|
+| Site config, hero, branding | `content/site.json` |
+| Contacts (email, WhatsApp, office) | `content/contacts.json` |
+| Sponsors | `content/sponsors.json` |
+| Events | `content/events/*.json` |
+| Workshops | `content/workshops/*.json` |
+| **ETC Lab Equipment** | `content/etc-lab/*.json` (116 files) |
+| Executives | `content/executives/2024-2025.json` |
 
 ## 🌐 Deployment (Vercel)
 
 ### 1. Push to GitHub
 ```bash
 git add .
-git commit -m "Initial commit"
+git commit -m "Your commit message"
 git push origin main
 ```
 
 ### 2. Connect to Vercel
 1. Go to [vercel.com](https://vercel.com) and import the repository
 2. Vercel auto-detects Next.js — no config needed
-3. Add environment variables (if needed):
-   - `NEXT_PUBLIC_SITE_URL` = your production URL
-4. Deploy!
+3. Deploy!
 
-### 3. Configure Decap CMS (Git Gateway)
-1. In Vercel dashboard, go to **Settings > Environment Variables**
-2. Add GitHub OAuth credentials (see below)
-3. Redeploy
+**That's it.** Every push to `main` triggers a new deployment.
 
-### GitHub OAuth for Decap CMS
-1. Go to GitHub > Settings > Developer settings > OAuth Apps > New OAuth App
-3. Application name: `LUG CMS`
-4. Homepage URL: `https://your-site.vercel.app`
-5. Authorization callback URL: `https://api.netlify.com/auth/done`
-6. Copy **Client ID** and **Client Secret**
-7. In Netlify (or Vercel), enable **Identity > Git Gateway** and add credentials
-
-**Alternative**: Use Netlify for hosting (has built-in Git Gateway) or configure GitHub OAuth directly.
-
-## 📝 Content Guide for Executives
+## 📝 Content Guide
 
 ### Adding an Event
-1. Go to `/admin` > Events > "New Event"
-2. Fill in: Title, Date, Time, Location, Category, Description
-3. Upload image (saved to `public/images/events/`)
-4. Add RSVP link (Google Form, Eventbrite, etc.)
-5. Set tags, resources, organizers
-6. Save as Draft or Publish
+1. Go to `content/events/` on GitHub
+2. Click **"Add file"** → **"Create new file"**
+3. Name: `YYYY-MM-DD-slug.json` (e.g., `2025-02-15-hackathon.json`)
+4. Paste template (see below) → Commit
+5. Live in ~2 minutes!
+
+**Event Template:**
+```json
+{
+  "slug": "hackathon-2025",
+  "title": "CSS Hackathon 2025",
+  "date": "2025-02-15",
+  "time": "09:00",
+  "location": "ETC Lab",
+  "category": "Hackathon",
+  "description": "24-hour hackathon with prizes!",
+  "longDescription": "Full details here...",
+  "image": "/images/events/hackathon-2025.jpg",
+  "rsvpLink": "https://forms.gle/...",
+  "capacity": 50,
+  "tags": ["hackathon", "prizes", "team"],
+  "resources": [],
+  "organizers": ["president", "events-officer"],
+  "status": "upcoming"
+}
+```
 
 ### Adding a Workshop
-Similar to events, but with: Duration, Level (Beginner/Intermediate/Advanced), Instructor, Series
+Same as events, but with:
+```json
+{
+  "slug": "workshop-slug",
+  "title": "Workshop Title",
+  "date": "2025-02-20",
+  "time": "14:00",
+  "duration": "3 hours",
+  "location": "CS Lab 1",
+  "level": "Beginner",
+  "description": "Short description",
+  "longDescription": "Full details...",
+  "image": "/images/workshops/workshop.jpg",
+  "registrationLink": "https://forms.gle/...",
+  "capacity": 30,
+  "instructor": "Education Officer",
+  "tags": ["tag1", "tag2"],
+  "resources": [],
+  "series": "Series Name (optional)",
+  "status": "upcoming"
+}
+```
+
+### Adding ETC Lab Equipment
+1. Go to `content/etc-lab/` on GitHub
+2. Click **"Add file"** → **"Create new file"**
+2. Name: `equipment-slug.json`
+3. Paste template → Commit
+
+**Equipment Template:**
+```json
+{
+  "slug": "equipment-slug",
+  "name": "Equipment Name",
+  "category": "Robotics & AI",  // or "3D Printing", "VR/AR", "Electronics & Prototyping", "Tools & Consumables", "Sensors & Modules", "Components & Parts", "Furniture & Infrastructure", "Displays & Visuals", "Other"
+  "model": "Model Name",
+  "serialNo": "SERIAL123",
+  "quantity": 1,
+  "location": "ETC Lab",
+  "tagRef": "TAG-001",
+  "description": "Description of the equipment",
+  "remark": "Additional notes",
+  "isConsumable": "NO",
+  "image": "/images/etc-lab/photo.jpg",
+  "status": "available",
+  "assignedTo": "",
+  "purchaseDate": "2025-01-15",
+  "condition": "new"
+}
+```
 
 ### Updating Executives
-1. Go to `/admin` > Executive Committee
-2. Edit the current year or create new academic year
-3. Add each member: Name, Role, Pronouns, Bio, Photo, Social links, Display Order
+Edit `content/executives/2024-2025.json` — add each member with name, role, pronouns, bio, photo, social links, display order.
 
 ### Updating Contacts
-Go to `/admin` > Contact & Support — add/edit email, WhatsApp, Discord, location entries.
+Edit `content/contacts.json` — add/edit email, WhatsApp, location entries.
+
+### Adding Photos
+1. Go to `public/images/events/` (or `workshops/`, `etc-lab/`, `exec/`)
+2. **"Add file"** → **"Upload files"** → drag photo
+3. Reference in JSON: `"/images/events/your-photo.jpg"`
 
 ## 🛠️ Development Commands
 
@@ -160,11 +216,9 @@ npm run lint     # Run ESLint
 - **Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS v4
-- **CMS**: Decap CMS (git-gateway backend)
-- **Content**: JSON files in `/content`
+- **Content**: JSON files in `/content` (edit on GitHub)
 - **Images**: Next.js Image Optimization
-- **Deployment**: Vercel (recommended) / Netlify
-- **Auth**: GitHub OAuth (for CMS)
+- **Deployment**: Vercel (auto-deploys on git push)
 
 ## 📄 License
 
@@ -180,9 +234,9 @@ MIT License — feel free to use for your own society!
 ## 📞 Support
 
 - **Technical Issues**: Create a GitHub Issue
-- **Content Updates**: Use `/admin` (Decap CMS)
+- **Content Updates**: Edit JSON files on GitHub
 - **General Questions**: mallo.alofa@gmail.com
 
 ---
 
-Built with Neumotron 3 Ultra 550B A55B (Nvidia) by Mall from Lancaster University Ghana
+Built by the CSS Technical Team at Lancaster University Ghana
